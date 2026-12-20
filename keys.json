@@ -1,0 +1,329 @@
+{
+  "source": "en",
+  "count": 50,
+  "keys": [
+    {
+      "key": "about",
+      "text": "About this tool",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "abouttext",
+      "text": "We built Translate Once as the free front door to Never Miss a Customer, the OVIA system for answering and serving every customer who arrives. A visitor who cannot read a site leaves it, and a site that words itself differently on every visit cannot be trusted. The dictionaries stay free either way, and they stay yours. When a site outgrows hand-kept dictionaries, the managed system takes the same rhythm over: strings extracted as pages change, dictionaries rebuilt and reviewed, new languages added on the same keys. The system is simply there when the work is better handed over.",
+      "placeholders": [],
+      "protectedTerms": [
+        "OVIA",
+        "Translate Once",
+        "Never Miss a Customer"
+      ]
+    },
+    {
+      "key": "add",
+      "text": "Add Translate Once to a site",
+      "placeholders": [],
+      "protectedTerms": [
+        "Translate Once"
+      ]
+    },
+    {
+      "key": "addnote",
+      "text": "A site adds the library file and the dictionary files, marks each string with its key, and offers the picker. From then on, adding a language is a build step, not a redesign: generate the dictionary, review it, lock the strings that matter, and commit. The page code never changes when a language is added or a wording is corrected.",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "colKey",
+      "text": "String",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "colSource",
+      "text": "Source",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "dash",
+      "text": "At a glance",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "demo",
+      "text": "Demo data, fictional",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "demop",
+      "text": "Below stands a small fictional site for Verano Studio, a studio that does not exist, wired to Translate Once exactly the way a real site wires it. Pick a language in the header and the whole page, the fictional site included, changes at once. Explore freely: nothing here is a real business.",
+      "placeholders": [],
+      "protectedTerms": [
+        "Translate Once",
+        "Verano Studio"
+      ]
+    },
+    {
+      "key": "dict",
+      "text": "The committed dictionaries",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "dictnote",
+      "text": "The demo page runs on the same dictionary files this repo ships. The table shows a sample of the strings with their source, so hand-set and generated wording can be told apart at a glance.",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "drift",
+      "text": "The no-drift check",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "driftbtn",
+      "text": "Run the check",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "driftnote",
+      "text": "Live translation at view time can word the same sentence differently on different visits. A committed dictionary cannot: the lookup returns the stored string, byte for byte. The check below switches the demo site between French and English twenty times and compares the French wording after every switch.",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "driftresult",
+      "text": "Checked {n} switches: the stored wording was identical on every pass.",
+      "placeholders": [
+        "n"
+      ],
+      "protectedTerms": []
+    },
+    {
+      "key": "foot",
+      "text": "We built this tool so any site can speak every language with the same words on every visit: translated once, stored in the open, and served as a lookup.",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "langlabel",
+      "text": "Language",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "limits",
+      "text": "Honest limits",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "limitstext",
+      "text": "A generated string is a starting point, not a finished translation: it carries the meaning, and a person who knows the language makes it exact. Quality here is locked string by string, so a dictionary is only as finished as its hand-set share, and the manifest says plainly what that share is. Languages without a committed dictionary show the source wording rather than a live machine guess, because a wrong sentence is worse than a source-language one.",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "local",
+      "text": "Everything runs on the device: no account, no server, and the language a visitor picks is stored only in the browser on that device.",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "mbbuyer",
+      "text": "Anyone. Any domain. Premium by design.",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "mbdef",
+      "text": "OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.",
+      "placeholders": [],
+      "protectedTerms": [
+        "OVIA"
+      ]
+    },
+    {
+      "key": "mbdoor",
+      "text": "Got questions?",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "mbhead",
+      "text": "Designed in the Studio. Proven in the Lab.",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "pipe",
+      "text": "How the dictionaries are built",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "pipenote",
+      "text": "The build reads the source dictionary, takes any hand-set file for a language first, and fills the remaining keys from a machine source, once. Placeholders such as {name} and protected terms such as brand names are masked before any machine pass and restored after it, so neither is ever altered. Every generated dictionary ships with a manifest that marks each string as hand-set or generated, so the quality state of every line is open to review. A hand-set correction is locked: later builds keep it, and the dictionary grows more exact with every pass.",
+      "placeholders": [
+        "name"
+      ],
+      "protectedTerms": []
+    },
+    {
+      "key": "srcGen",
+      "text": "Generated",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "srcHand",
+      "text": "Hand-set",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "statcalls",
+      "text": "Network calls at switch time",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "statdict",
+      "text": "Committed dictionaries",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "statdrift",
+      "text": "Wording drift between visits",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "statstrings",
+      "text": "Strings in each dictionary",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "statusReady",
+      "text": "Ready. Pick a language above and watch the whole page change at once.",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "step1",
+      "text": "The site is written once, in one source language, with every string under a key. Nothing else about the site changes.",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "step1t",
+      "text": "1. Write the source once",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "step2",
+      "text": "A build step produces one dictionary file per language. Hand-set wording always wins over generated wording, and brand terms are protected, so the approved text is the text that ships.",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "step2t",
+      "text": "2. Translate once, at build time",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "step3",
+      "text": "At run time the page looks each key up in the committed dictionary. No network call, no live machine translation, no drift between visits.",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "step3t",
+      "text": "3. Serve the same words forever",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "sub",
+      "text": "We give any site every language with no drift: the wording is translated once, at build time, stored in dictionary files in the repo, and served as a static lookup. Every visit shows the same words, switching is instant, and no translation call happens when a visitor reads the page.",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "title",
+      "text": "Translate Once",
+      "placeholders": [],
+      "protectedTerms": [
+        "Translate Once"
+      ]
+    },
+    {
+      "key": "vsBody",
+      "text": "Verano Studio designs and builds websites for small businesses that want to be read in every language their customers speak.",
+      "placeholders": [],
+      "protectedTerms": [
+        "Verano Studio"
+      ]
+    },
+    {
+      "key": "vsContact",
+      "text": "Contact",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "vsCta",
+      "text": "Book a call",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "vsHead",
+      "text": "Warm, clear websites for growing businesses",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "vsHome",
+      "text": "Home",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "vsPrice",
+      "text": "Projects from {price} per engagement.",
+      "placeholders": [
+        "price"
+      ],
+      "protectedTerms": []
+    },
+    {
+      "key": "vsPrices",
+      "text": "Prices",
+      "placeholders": [],
+      "protectedTerms": []
+    },
+    {
+      "key": "vsWelcome",
+      "text": "Welcome back, {name}.",
+      "placeholders": [
+        "name"
+      ],
+      "protectedTerms": []
+    },
+    {
+      "key": "vsWork",
+      "text": "Work",
+      "placeholders": [],
+      "protectedTerms": []
+    }
+  ]
+}
