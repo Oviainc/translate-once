@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.ico" sizes="any" media="(prefers-color-scheme: light)">
+<link rel="icon" href="favicon-white.ico" sizes="any" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" media="(prefers-color-scheme: light)">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32-white.png" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>Translate Once: Any site in any language, with no drift — Ovia Inc</title>
+<meta name="description" content="We built a local-first translation layer for any site: wording is translated once at build time, stored in dictionary files in the repo, and served as a static lookup. Every visit shows the same words, switching is instant, hand-set wording is locked, and no translation call happens at run time. No account, data stays in the browser.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111111;--black:#000000;--paper:#ffffff;--line:#e5e5e5;--line-dark:#232323;--muted:#6f6f6f;--small:#404040;--green:#1a7f4b;--font-body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;--font-display:"Zen Kaku Gothic New","Manrope","Hiragino Kaku Gothic ProN",system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--font-body);font-size:17px;line-height:1.6;background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased}
+::selection{background:var(--ink);color:#fff}
+[hidden]{display:none!important}
+.wrap,main{max-width:1200px;margin:0 auto;padding-left:20px;padding-right:20px}
+header.site{border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--paper);z-index:60}
+main .card{scroll-margin-top:84px}
+header.site .bar{display:flex;align-items:center;gap:14px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.brand-mark{height:30px;width:30px;display:block}
+.brand-name{font-family:var(--font-display);font-weight:700;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase}
+.langbar{margin-left:auto;display:flex;align-items:center;gap:10px}
+.langbar label{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0}
+.langbar select{font:inherit;font-size:.85rem;font-weight:600;color:var(--ink);background:#fff;border:1px solid var(--line-dark);border-radius:0;padding:7px 8px;max-width:210px;cursor:pointer}
+.hero{border-bottom:1px solid var(--line);padding:52px 0 42px}
+h1{font-family:var(--font-display);font-weight:900;font-size:clamp(2rem,5vw,3.3rem);line-height:1.05;letter-spacing:-.01em;margin:0 0 14px}
+h2,h3{font-family:var(--font-display)}
+.hero p{margin:0;max-width:760px;font-size:1.06rem;line-height:1.65;color:#3d3d3d}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}
+.step{border-top:2px solid var(--ink);padding-top:14px}
+.step b{display:block;font-family:var(--font-display);font-weight:700;font-size:1.02rem;margin-bottom:5px}
+.step span{font-size:.94rem;line-height:1.55;color:#3d3d3d}
+main{padding-top:26px;padding-bottom:6px}
+.btn{display:inline-block;border:1.5px solid var(--ink);background:#fff;color:var(--ink);padding:12px 24px;border-radius:0;cursor:pointer;font-family:var(--font-body);font-weight:700;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;line-height:1.3}
+.btn:hover{background:var(--ink);color:#fff}
+.btn.primary{background:var(--ink);color:#fff}
+.btn.primary:hover{background:#fff;color:var(--ink)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.card{background:#fff;border:1px solid var(--line);border-radius:0;padding:24px;margin-bottom:20px}
+.card h2{font-family:var(--font-display);margin:0 0 14px;font-size:1.28rem;font-weight:900;line-height:1.2}
+.card h3{font-family:var(--font-display);margin:18px 0 8px;font-size:1rem;font-weight:700}
+.small{font-size:.86rem;color:var(--small);line-height:1.6}
+.status{font-size:.92rem;color:var(--small);margin:0 0 16px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.stat{border:1px solid var(--line);padding:16px 18px}
+.stat b{font-family:var(--font-display);font-size:1.65rem;font-weight:900;display:block;line-height:1.1}
+.stat span{font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.demo-banner{border:1.5px dashed var(--ink);padding:14px 16px;margin-bottom:18px}
+.demo-banner b{font-family:var(--font-display)}
+.minisite{border:2px solid var(--ink);padding:0;margin-top:6px}
+.minisite .ms-bar{display:flex;align-items:center;gap:16px;border-bottom:1px solid var(--line);padding:12px 18px;flex-wrap:wrap}
+.minisite .ms-name{font-family:var(--font-display);font-weight:900;font-size:1.05rem}
+.minisite .ms-nav{margin-left:auto;display:flex;gap:14px;font-size:.86rem;font-weight:600}
+.minisite .ms-body{padding:22px 18px 26px}
+.minisite .ms-body h3{font-size:1.45rem;font-weight:900;margin:0 0 8px;line-height:1.2}
+.minisite .ms-body p{margin:0 0 10px;max-width:640px}
+.minisite .ms-welcome{font-weight:700}
+table.dict{width:100%;border-collapse:collapse;font-size:.88rem}
+table.dict th,table.dict td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+table.dict th{font-family:var(--font-display);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase}
+.badge{display:inline-block;border:1px solid var(--ink);padding:1px 7px;font-size:.68rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.badge.gen{border-color:var(--muted);color:var(--muted)}
+pre.code{background:#111111;color:#f5f5f5;padding:16px 18px;overflow-x:auto;font-size:.84rem;line-height:1.55;border-radius:0}
+.fig{width:100%;height:auto;display:block;border:1px solid var(--line)}
+footer{max-width:1200px;margin:14px auto 0;padding:26px 20px 40px;border-top:1px solid var(--line);color:var(--small);font-size:.86rem;line-height:1.6}
+footer p{margin:0}
+.foot-head{font-family:var(--font-display);font-weight:900;font-size:1.05rem;color:var(--ink)}
+.foot-name{font-family:var(--font-display);font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);margin-top:10px}
+.foot-tag{color:var(--muted)}
+.foot-ver{color:var(--muted);font-size:.78rem}
+footer a{color:var(--ink);font-weight:700}
+@media(max-width:820px){.steps{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap bar">
+<img class="brand-mark" src="favicon-32.png" alt="Ovia Inc logo">
+<span class="brand-name">OVIA Inc Studio Lab</span>
+<div class="langbar"><label for="langPick" data-i18n="langlabel">Language</label><select id="langPick" aria-label="Language"><option value="en">English</option><option value="fr">Français</option><option value="es">Español</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="pt">Português</option><option value="pt-BR">Português (Brasil)</option><option value="nl">Nederlands</option><option value="sv">Svenska</option><option value="nb">Norsk</option><option value="da">Dansk</option><option value="fi">Suomi</option><option value="pl">Polski</option><option value="cs">Čeština</option><option value="sk">Slovenčina</option><option value="sl">Slovenščina</option><option value="hr">Hrvatski</option><option value="sr">Srpski</option><option value="uk">Українська</option><option value="ru">Русский</option><option value="bg">Български</option><option value="el">Ελληνικά</option><option value="tr">Türkçe</option><option value="ro">Română</option><option value="hu">Magyar</option><option value="et">Eesti</option><option value="lv">Latviešu</option><option value="lt">Lietuvių</option><option value="ga">Gaeilge</option><option value="cy">Cymraeg</option><option value="is">Íslenska</option><option value="ca">Català</option><option value="eu">Euskara</option><option value="gl">Galego</option><option value="sq">Shqip</option><option value="mk">Македонски</option><option value="az">Azərbaycan</option><option value="ka">ქართული</option><option value="hy">Հայերեն</option><option value="kk">Қазақша</option><option value="uz">Oʻzbek</option><option value="ar">العربية</option><option value="he">עברית</option><option value="fa">فارسی</option><option value="ur">اردو</option><option value="hi">हिन्दी</option><option value="bn">বাংলা</option><option value="pa">ਪੰਜਾਬੀ</option><option value="ta">தமிழ்</option><option value="te">తెలుగు</option><option value="ml">മലയാളം</option><option value="mr">मराठी</option><option value="gu">ગુજરાતી</option><option value="kn">ಕನ್ನಡ</option><option value="ne">नेपाली</option><option value="si">සිංහල</option><option value="th">ไทย</option><option value="vi">Tiếng Việt</option><option value="id">Bahasa Indonesia</option><option value="ms">Bahasa Melayu</option><option value="fil">Filipino</option><option value="zh-CN">中文 (简体)</option><option value="zh-TW">中文 (繁體)</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="sw">Kiswahili</option><option value="am">አማርኛ</option><option value="ha">Hausa</option><option value="yo">Yorùbá</option><option value="ig">Igbo</option><option value="zu">IsiZulu</option><option value="af">Afrikaans</option><option value="my">မြန်မာ</option><option value="km">ខ្មែរ</option><option value="lo">ລາວ</option><option value="mn">Монгол</option></select></div>
+</div></header>
+
+<section class="hero"><div class="wrap">
+<h1 data-i18n="title">Translate Once</h1>
+<p data-i18n="sub">We give any site every language with no drift: the wording is translated once, at build time, stored in dictionary files in the repo, and served as a static lookup. Every visit shows the same words, switching is instant, and no translation call happens when a visitor reads the page.</p>
+<div class="steps">
+<div class="step"><b data-i18n="step1t">1. Write the source once</b><span data-i18n="step1">The site is written once, in one source language, with every string under a key. Nothing else about the site changes.</span></div>
+<div class="step"><b data-i18n="step2t">2. Translate once, at build time</b><span data-i18n="step2">A build step produces one dictionary file per language. Hand-set wording always wins over generated wording, and brand terms are protected, so the approved text is the text that ships.</span></div>
+<div class="step"><b data-i18n="step3t">3. Serve the same words forever</b><span data-i18n="step3">At run time the page looks each key up in the committed dictionary. No network call, no live machine translation, no drift between visits.</span></div>
+</div>
+</div></section>
+
+<main>
+<p class="status" id="status">Ready. Pick a language above and watch the whole page change at once.</p>
+
+<section class="card"><h2 data-i18n="dash">At a glance</h2>
+<div class="stats">
+<div class="stat"><b id="statDictCount">1</b><span data-i18n="statdict">Committed dictionaries</span></div>
+<div class="stat"><b id="statStringCount">0</b><span data-i18n="statstrings">Strings in each dictionary</span></div>
+<div class="stat"><b>0</b><span data-i18n="statcalls">Network calls at switch time</span></div>
+<div class="stat"><b>0</b><span data-i18n="statdrift">Wording drift between visits</span></div>
+</div>
+<p class="small" data-i18n="local">Everything runs on the device: no account, no server, and the language a visitor picks is stored only in the browser on that device.</p>
+</section>
+
+<section class="card"><h2 data-i18n="demo">Demo data, fictional</h2>
+<p class="small" data-i18n="demop">Below stands a small fictional site for Verano Studio, a studio that does not exist, wired to Translate Once exactly the way a real site wires it. Pick a language in the header and the whole page, the fictional site included, changes at once. Explore freely: nothing here is a real business.</p>
+<div class="minisite">
+<div class="ms-bar"><span class="ms-name">Verano Studio</span><nav class="ms-nav"><span data-i18n="vsHome">Home</span><span data-i18n="vsWork">Work</span><span data-i18n="vsPrices">Prices</span><span data-i18n="vsContact">Contact</span></nav></div>
+<div class="ms-body">
+<h3 data-i18n="vsHead">Warm, clear websites for growing businesses</h3>
+<p data-i18n="vsBody">Verano Studio designs and builds websites for small businesses that want to be read in every language their customers speak.</p>
+<p class="ms-welcome" id="vsWelcome">Welcome back, Alex.</p>
+<p id="vsPrice">Projects from $4,800 per engagement.</p>
+<button class="btn primary" type="button" data-i18n="vsCta">Book a call</button>
+</div>
+</div>
+</section>
+
+<section class="card"><h2 data-i18n="drift">The no-drift check</h2>
+<p class="small" data-i18n="driftnote">Live translation at view time can word the same sentence differently on different visits. A committed dictionary cannot: the lookup returns the stored string, byte for byte. The check below switches the demo site between French and English twenty times and compares the French wording after every switch.</p>
+<div class="actions" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center">
+<button class="btn" type="button" id="driftBtn" data-i18n="driftbtn">Run the check</button>
+<span class="small" id="driftResult" role="status"></span>
+</div>
+</section>
+
+<section class="card"><h2 data-i18n="pipe">How the dictionaries are built</h2>
+<p class="small" data-i18n="pipenote">The build reads the source dictionary, takes any hand-set file for a language first, and fills the remaining keys from a machine source, once. Placeholders such as {name} and protected terms such as brand names are masked before any machine pass and restored after it, so neither is ever altered. Every generated dictionary ships with a manifest that marks each string as hand-set or generated, so the quality state of every line is open to review. A hand-set correction is locked: later builds keep it, and the dictionary grows more exact with every pass.</p>
+<img class="fig" src="assets/workflow.svg" alt="Ovia Inc — Diagram of the Translate Once build: write the source once, translate once at build time, commit the dictionaries, then serve static lookups at run time" style="margin-top:14px">
+</section>
+
+<section class="card"><h2 data-i18n="dict">The committed dictionaries</h2>
+<p class="small" data-i18n="dictnote">The demo page runs on the same dictionary files this repo ships. The table shows a sample of the strings with their source, so hand-set and generated wording can be told apart at a glance.</p>
+<div style="overflow-x:auto;margin-top:12px"><table class="dict" id="dictTable"></table></div>
+</section>
+
+<section class="card"><h2 data-i18n="add">Add Translate Once to a site</h2>
+<p class="small" data-i18n="addnote">A site adds the library file and the dictionary files, marks each string with its key, and offers the picker. From then on, adding a language is a build step, not a redesign: generate the dictionary, review it, lock the strings that matter, and commit. The page code never changes when a language is added or a wording is corrected.</p>
+<pre class="code">&lt;script src="dictionaries.js"&gt;&lt;/script&gt;
+&lt;script src="translate-once.js"&gt;&lt;/script&gt;
+&lt;p data-i18n="vsCta"&gt;Book a call&lt;/p&gt;
+&lt;script&gt;TranslateOnce.init({ dictionaries: window.TO_DICTS });&lt;/script&gt;</pre>
+</section>
+
+<section class="card"><h2 data-i18n="limits">Honest limits</h2>
+<p class="small" data-i18n="limitstext">A generated string is a starting point, not a finished translation: it carries the meaning, and a person who knows the language makes it exact. Quality here is locked string by string, so a dictionary is only as finished as its hand-set share, and the manifest says plainly what that share is. Languages without a committed dictionary show the source wording rather than a live machine guess, because a wrong sentence is worse than a source-language one.</p>
+</section>
+
+<section class="card"><h2 data-i18n="about">About this tool</h2>
+<p class="small" data-i18n="abouttext">We built Translate Once as the free front door to Never Miss a Customer, the OVIA system for answering and serving every customer who arrives. A visitor who cannot read a site leaves it, and a site that words itself differently on every visit cannot be trusted. The dictionaries stay free either way, and they stay yours. When a site outgrows hand-kept dictionaries, the managed system takes the same rhythm over: strings extracted as pages change, dictionaries rebuilt and reviewed, new languages added on the same keys. The system is simply there when the work is better handed over.</p>
+</section>
+</main>
+
+<footer><p class="foot-head" data-i18n="mbhead">Designed in the Studio. Proven in the Lab.</p><p data-i18n="mbdef">OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.</p><p data-i18n="mbbuyer">Anyone. Any domain. Premium by design.</p><p class="foot-name">OVIA Inc Studio Lab</p><p data-i18n="foot">We built this tool so any site can speak every language with the same words on every visit: translated once, stored in the open, and served as a lookup.</p><p><a href="https://oviainc.com/#contact" data-i18n="mbdoor">Got questions?</a></p><p class="foot-tag">#toyoursatisfaction</p><p class="foot-ver">Version 1.0.0</p></footer>
+
+<script src="dictionaries.js"></script>
+<script src="translate-once.js"></script>
+<script>
+(function () {
+  var TO = window.TranslateOnce;
+  var PROTECTED = ['OVIA', 'Translate Once', 'Verano Studio', 'GitHub Pages', 'Never Miss a Customer'];
+  TO.init({ dictionaries: window.TO_DICTS || {}, protectedTerms: PROTECTED });
+
+  var LANG_NAMES = { en: 'English', fr: 'Français', es: 'Español', de: 'Deutsch', pt: 'Português', it: 'Italiano' };
+  var SAMPLE_KEYS = ['title', 'sub', 'step2', 'vsWelcome', 'vsPrice', 'driftbtn', 'local', 'limitstext'];
+
+  document.getElementById('statDictCount').textContent = String(TO.languages().length);
+  document.getElementById('statStringCount').textContent = String(Object.keys((window.TO_DICTS || {}).en || {}).length);
+
+  function fillParams() {
+    document.getElementById('vsWelcome').textContent = TO.t('vsWelcome', { name: 'Alex' });
+    document.getElementById('vsPrice').textContent = TO.t('vsPrice', { price: '$4,800' });
+  }
+
+  function provenance(lang, key) {
+    var langs = (window.TO_MANIFEST && window.TO_MANIFEST.languages) || {};
+    var entry = langs[lang] && langs[lang].keys && langs[lang].keys[key];
+    return entry ? entry.source : null;
+  }
+
+  function renderTable() {
+    var table = document.getElementById('dictTable');
+    var langs = TO.languages();
+    var head = '<tr><th>' + TO.t('colKey') + '</th>' + langs.map(function (lang) {
+      return '<th>' + (LANG_NAMES[lang] || lang) + '</th>';
+    }).join('') + '<th>' + TO.t('colSource') + '</th></tr>';
+    var rows = SAMPLE_KEYS.map(function (key) {
+      var cells = langs.map(function (lang) {
+        var found = TO.entry(lang, key);
+        return '<td>' + (found ? found.text : '') + '</td>';
+      }).join('');
+      var cur = TO.language();
+      var src = cur === TO.source() ? null : provenance(cur, key);
+      var badge = src === 'hand-set' ? '<span class="badge">' + TO.t('srcHand') + '</span>'
+        : src === 'generated' ? '<span class="badge gen">' + TO.t('srcGen') + '</span>' : '';
+      return '<tr><td><b>' + key + '</b></td>' + cells + '<td>' + badge + '</td></tr>';
+    }).join('');
+    table.innerHTML = head + rows;
+  }
+
+  TO.bindPicker(document.getElementById('langPick'), LANG_NAMES);
+  TO.onChange(function () {
+    fillParams();
+    renderTable();
+    document.getElementById('status').textContent = TO.t('statusReady');
+  });
+  fillParams();
+  renderTable();
+
+  document.getElementById('driftBtn').addEventListener('click', function () {
+    var before = TO.language();
+    var reference = null;
+    var identical = true;
+    for (var n = 0; n < 20; n++) {
+      TO.setLanguage('en');
+      TO.setLanguage('fr');
+      var sample = TO.t('vsHead') + '|' + TO.t('sub') + '|' + TO.t('vsWelcome', { name: 'Alex' });
+      if (reference === null) { reference = sample; }
+      else if (sample !== reference) { identical = false; }
+    }
+    TO.setLanguage(before);
+    document.getElementById('driftResult').textContent = identical
+      ? TO.t('driftresult', { n: 20 })
+      : 'Check failed: the wording changed between passes.';
+  });
+})();
+</script>
+</body>
+</html>
