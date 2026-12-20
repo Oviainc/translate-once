@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="430" viewBox="0 0 1060 430">
+<rect width="1060" height="430" fill="#ffffff"/>
+<g font-family="Arial,sans-serif" fill="#111111">
+<rect x="30" y="30" width="1000" height="370" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<rect x="30" y="30" width="1000" height="54" fill="#111111"/>
+<text x="56" y="65" font-size="17" font-weight="700" fill="#ffffff">OVIA Inc Studio Lab</text>
+<text x="1004" y="65" text-anchor="end" font-size="15" fill="#ffffff">Language: Français &#9662;</text>
+<text x="56" y="128" font-size="30" font-weight="700">Translate Once</text>
+<text x="56" y="158" font-size="15" fill="#525252">Nous donnons à tout site chaque langue, sans dérive : le texte est traduit une seule fois,</text>
+<text x="56" y="180" font-size="15" fill="#525252">conservé dans des fichiers dictionnaires, puis servi par simple consultation.</text>
+<g font-size="14">
+<rect x="56" y="206" width="290" height="76" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="72" y="236" font-weight="700">Dictionnaires livrés</text><text x="72" y="260" font-size="20" font-weight="700">6</text>
+<rect x="362" y="206" width="290" height="76" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="378" y="236" font-weight="700">Appels réseau au changement</text><text x="378" y="260" font-size="20" font-weight="700">0</text>
+<rect x="668" y="206" width="336" height="76" fill="#000000"/>
+<text x="684" y="236" font-weight="700" fill="#ffffff">Dérive entre les visites</text><text x="684" y="260" font-size="20" font-weight="700" fill="#ffffff">0</text>
+</g>
+<rect x="56" y="306" width="948" height="66" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="72" y="334" font-size="14" font-weight="700">Verano Studio, site fictif de démonstration</text>
+<text x="72" y="358" font-size="14" fill="#525252">« Bon retour, Alex. » La même phrase, mot pour mot, à chaque visite.</text>
+</g>
+</svg>
