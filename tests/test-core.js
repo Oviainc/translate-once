@@ -83,9 +83,7 @@ const first = renderAll(TO);
 const second = renderAll(TO);
 eq('determinism: two full renders are identical', second, first);
 TO = fresh();
-TO.register('es', fakeWindow.TO_DICTS.es);
-TO.register('fr', fakeWindow.TO_DICTS.fr);
-TO.register('en', fakeWindow.TO_DICTS.en);
+Object.keys(fakeWindow.TO_DICTS).sort().reverse().forEach(lang => TO.register(lang, fakeWindow.TO_DICTS[lang]));
 eq('determinism: registration order does not change output', renderAll(TO), first);
 
 // Protected terms: intact in the shipped dictionaries, flagged when altered
@@ -93,6 +91,9 @@ TO = fresh();
 TO.init({ dictionaries: fakeWindow.TO_DICTS, protectedTerms: ['OVIA', 'Translate Once', 'Verano Studio', 'Never Miss a Customer'] });
 eq('protected terms intact in fr', TO.checkProtected('fr'), []);
 eq('protected terms intact in es', TO.checkProtected('es'), []);
+eq('protected terms intact in de', TO.checkProtected('de'), []);
+eq('protected terms intact in pt', TO.checkProtected('pt'), []);
+eq('protected terms intact in it', TO.checkProtected('it'), []);
 TO.register('fr', { abouttext: 'Un texte sans le nom du système.' }, { source: 'hand-set', locked: true });
 ok('altered protected term is flagged', TO.checkProtected('fr').some(v => v.term === 'Never Miss a Customer'));
 

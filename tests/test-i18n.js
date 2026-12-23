@@ -72,8 +72,8 @@ for (const lang of ['fr', 'es', 'de', 'pt', 'it']) {
   ok(`${lang} coinciding short words stay rare`, copiedShort.length <= 2);
 }
 
-// The hand-set files are the provenance ground truth for fr and es
-for (const lang of ['fr', 'es']) {
+// The hand-set files are the provenance ground truth
+for (const lang of ['fr', 'es', 'de', 'pt', 'it']) {
   const handset = JSON.parse(fs.readFileSync(path.join(dir, 'build', 'handset', `${lang}.json`), 'utf8'));
   const dict = JSON.parse(fs.readFileSync(path.join(dir, 'i18n', `${lang}.json`), 'utf8'));
   eq(`${lang} hand-set file covers every source key`, Object.keys(handset).sort(), enKeys);
