@@ -33,7 +33,7 @@ Propietarios de sitios, estudios, tiendas, clínicas, oficios y editoriales que 
 2. **Traducir una vez.** `node build/extract.js` reúne las claves en una lista de trabajo; `node build/generate.js` escribe un diccionario por idioma en `i18n/`, primero los archivos ajustados a mano, una fuente automática conectable para el resto, con marcadores y términos protegidos enmascarados durante la pasada automática; `node build/bundle.js` reúne los diccionarios entregados en `dictionaries.js` para las páginas que prefieren etiquetas de script.
 3. **Servir para siempre.** La página carga la biblioteca y los diccionarios una vez. Elegir un idioma es una simple consulta. Añadir un idioma después es un paso de construcción, no un rediseño: generar, revisar, bloquear los textos que importan, entregar. El código de la página nunca cambia.
 
-Los diccionarios de demostración de este repositorio llevan el inglés como fuente, el francés y el español por completo ajustados a mano y bloqueados, y otros idiomas generados una vez por una fuente automática local cuando hay una disponible; el manifiesto declara, por idioma, exactamente cuántos textos están ajustados a mano, cuántos están generados y qué claves siguen siendo huecos.
+Los diccionarios de demostración de este repositorio llevan el inglés como fuente, el francés, el español, el alemán, el portugués y el italiano por completo ajustados a mano y bloqueados, y otros idiomas generados una vez por una fuente automática local cuando hay una disponible; el manifiesto declara, por idioma, exactamente cuántos textos están ajustados a mano, cuántos están generados y qué claves siguen siendo huecos.
 
 ## Cómo funciona la ventaja
 

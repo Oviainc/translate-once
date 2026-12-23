@@ -33,7 +33,7 @@ Site owners, studios, shops, clinics, trades and publishers who serve readers in
 2. **Translate once.** `node build/extract.js` collects the keys into a worklist; `node build/generate.js` writes one dictionary per language into `i18n/`, hand-set files first, a pluggable machine source for the rest, with placeholders and protected terms masked across the machine pass; `node build/bundle.js` packs the committed dictionaries into `dictionaries.js` for pages that prefer script tags.
 3. **Serve forever.** The page loads the library and the dictionaries once. Picking a language is a static lookup. Adding a language later is a build step, not a redesign: generate, review, lock the strings that matter, commit. The page code never changes.
 
-The demo dictionaries in this repo carry English as the source, French and Spanish fully hand-set and locked, and further languages generated once by a local machine source where one is available; the manifest states, per language, exactly how many strings are hand-set, how many are generated, and which keys are still gaps.
+The demo dictionaries in this repo carry English as the source, French, Spanish, German, Portuguese and Italian fully hand-set and locked, and further languages generated once by a local machine source where one is available; the manifest states, per language, exactly how many strings are hand-set, how many are generated, and which keys are still gaps.
 
 ## How the moat works
 

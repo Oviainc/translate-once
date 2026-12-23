@@ -33,7 +33,7 @@ Les propriétaires de sites, studios, boutiques, cliniques, artisans et éditeur
 2. **Traduire une fois.** `node build/extract.js` rassemble les clés dans une liste de travail ; `node build/generate.js` écrit un dictionnaire par langue dans `i18n/`, fichiers réglés à la main d’abord, une source automatique enfichable pour le reste, marqueurs et termes protégés masqués pendant le passage automatique ; `node build/bundle.js` rassemble les dictionnaires livrés dans `dictionaries.js` pour les pages qui préfèrent les balises de script.
 3. **Servir pour toujours.** La page charge la bibliothèque et les dictionnaires une fois. Choisir une langue est une simple consultation. Ajouter une langue plus tard est une étape de construction, pas une refonte : générer, relire, verrouiller les textes qui comptent, livrer. Le code de la page ne change jamais.
 
-Les dictionnaires de démonstration de ce dépôt portent l’anglais comme source, le français et l’espagnol entièrement réglés à la main et verrouillés, et d’autres langues générées une fois par une source automatique locale lorsqu’une est disponible ; le manifeste déclare, par langue, exactement combien de textes sont réglés à la main, combien sont générés, et quelles clés restent des manques.
+Les dictionnaires de démonstration de ce dépôt portent l’anglais comme source, le français, l’espagnol, l’allemand, le portugais et l’italien entièrement réglés à la main et verrouillés, et d’autres langues générées une fois par une source automatique locale lorsqu’une est disponible ; le manifeste déclare, par langue, exactement combien de textes sont réglés à la main, combien sont générés, et quelles clés restent des manques.
 
 ## Comment l’avantage se construit
 
