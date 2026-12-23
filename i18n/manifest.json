@@ -423,184 +423,634 @@
       }
     },
     "de": {
-      "status": "not generated",
+      "status": "committed",
       "machineSource": null,
-      "strings": 0,
-      "handSet": 0,
+      "strings": 50,
+      "handSet": 50,
       "generated": 0,
-      "gaps": [
-        "about",
-        "abouttext",
-        "add",
-        "addnote",
-        "colKey",
-        "colSource",
-        "dash",
-        "demo",
-        "demop",
-        "dict",
-        "dictnote",
-        "drift",
-        "driftbtn",
-        "driftnote",
-        "driftresult",
-        "foot",
-        "langlabel",
-        "limits",
-        "limitstext",
-        "local",
-        "mbbuyer",
-        "mbdef",
-        "mbdoor",
-        "mbhead",
-        "pipe",
-        "pipenote",
-        "srcGen",
-        "srcHand",
-        "statcalls",
-        "statdict",
-        "statdrift",
-        "statstrings",
-        "statusReady",
-        "step1",
-        "step1t",
-        "step2",
-        "step2t",
-        "step3",
-        "step3t",
-        "sub",
-        "title",
-        "vsBody",
-        "vsContact",
-        "vsCta",
-        "vsHead",
-        "vsHome",
-        "vsPrice",
-        "vsPrices",
-        "vsWelcome",
-        "vsWork"
-      ],
-      "keys": {}
+      "gaps": [],
+      "keys": {
+        "about": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "abouttext": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "add": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "addnote": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "colKey": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "colSource": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "dash": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "demo": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "demop": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "dict": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "dictnote": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "drift": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "driftbtn": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "driftnote": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "driftresult": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "foot": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "langlabel": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "limits": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "limitstext": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "local": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "mbbuyer": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "mbdef": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "mbdoor": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "mbhead": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "pipe": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "pipenote": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "srcGen": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "srcHand": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "statcalls": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "statdict": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "statdrift": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "statstrings": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "statusReady": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "step1": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "step1t": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "step2": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "step2t": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "step3": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "step3t": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "sub": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "title": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "vsBody": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "vsContact": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "vsCta": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "vsHead": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "vsHome": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "vsPrice": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "vsPrices": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "vsWelcome": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "vsWork": {
+          "source": "hand-set",
+          "locked": true
+        }
+      }
     },
     "pt": {
-      "status": "not generated",
+      "status": "committed",
       "machineSource": null,
-      "strings": 0,
-      "handSet": 0,
+      "strings": 50,
+      "handSet": 50,
       "generated": 0,
-      "gaps": [
-        "about",
-        "abouttext",
-        "add",
-        "addnote",
-        "colKey",
-        "colSource",
-        "dash",
-        "demo",
-        "demop",
-        "dict",
-        "dictnote",
-        "drift",
-        "driftbtn",
-        "driftnote",
-        "driftresult",
-        "foot",
-        "langlabel",
-        "limits",
-        "limitstext",
-        "local",
-        "mbbuyer",
-        "mbdef",
-        "mbdoor",
-        "mbhead",
-        "pipe",
-        "pipenote",
-        "srcGen",
-        "srcHand",
-        "statcalls",
-        "statdict",
-        "statdrift",
-        "statstrings",
-        "statusReady",
-        "step1",
-        "step1t",
-        "step2",
-        "step2t",
-        "step3",
-        "step3t",
-        "sub",
-        "title",
-        "vsBody",
-        "vsContact",
-        "vsCta",
-        "vsHead",
-        "vsHome",
-        "vsPrice",
-        "vsPrices",
-        "vsWelcome",
-        "vsWork"
-      ],
-      "keys": {}
+      "gaps": [],
+      "keys": {
+        "about": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "abouttext": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "add": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "addnote": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "colKey": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "colSource": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "dash": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "demo": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "demop": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "dict": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "dictnote": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "drift": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "driftbtn": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "driftnote": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "driftresult": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "foot": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "langlabel": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "limits": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "limitstext": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "local": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "mbbuyer": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "mbdef": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "mbdoor": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "mbhead": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "pipe": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "pipenote": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "srcGen": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "srcHand": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "statcalls": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "statdict": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "statdrift": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "statstrings": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "statusReady": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "step1": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "step1t": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "step2": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "step2t": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "step3": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "step3t": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "sub": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "title": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "vsBody": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "vsContact": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "vsCta": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "vsHead": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "vsHome": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "vsPrice": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "vsPrices": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "vsWelcome": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "vsWork": {
+          "source": "hand-set",
+          "locked": true
+        }
+      }
     },
     "it": {
-      "status": "not generated",
+      "status": "committed",
       "machineSource": null,
-      "strings": 0,
-      "handSet": 0,
+      "strings": 50,
+      "handSet": 50,
       "generated": 0,
-      "gaps": [
-        "about",
-        "abouttext",
-        "add",
-        "addnote",
-        "colKey",
-        "colSource",
-        "dash",
-        "demo",
-        "demop",
-        "dict",
-        "dictnote",
-        "drift",
-        "driftbtn",
-        "driftnote",
-        "driftresult",
-        "foot",
-        "langlabel",
-        "limits",
-        "limitstext",
-        "local",
-        "mbbuyer",
-        "mbdef",
-        "mbdoor",
-        "mbhead",
-        "pipe",
-        "pipenote",
-        "srcGen",
-        "srcHand",
-        "statcalls",
-        "statdict",
-        "statdrift",
-        "statstrings",
-        "statusReady",
-        "step1",
-        "step1t",
-        "step2",
-        "step2t",
-        "step3",
-        "step3t",
-        "sub",
-        "title",
-        "vsBody",
-        "vsContact",
-        "vsCta",
-        "vsHead",
-        "vsHome",
-        "vsPrice",
-        "vsPrices",
-        "vsWelcome",
-        "vsWork"
-      ],
-      "keys": {}
+      "gaps": [],
+      "keys": {
+        "about": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "abouttext": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "add": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "addnote": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "colKey": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "colSource": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "dash": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "demo": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "demop": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "dict": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "dictnote": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "drift": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "driftbtn": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "driftnote": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "driftresult": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "foot": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "langlabel": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "limits": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "limitstext": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "local": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "mbbuyer": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "mbdef": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "mbdoor": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "mbhead": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "pipe": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "pipenote": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "srcGen": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "srcHand": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "statcalls": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "statdict": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "statdrift": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "statstrings": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "statusReady": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "step1": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "step1t": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "step2": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "step2t": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "step3": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "step3t": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "sub": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "title": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "vsBody": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "vsContact": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "vsCta": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "vsHead": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "vsHome": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "vsPrice": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "vsPrices": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "vsWelcome": {
+          "source": "hand-set",
+          "locked": true
+        },
+        "vsWork": {
+          "source": "hand-set",
+          "locked": true
+        }
+      }
     }
   }
 }
